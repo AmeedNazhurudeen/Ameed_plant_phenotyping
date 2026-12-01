@@ -1,0 +1,14 @@
+# main pipeline (02_pipeline_aug-nov) and README media
+numpy
+scipy
+scikit-learn==1.7.2        # the saved models were trained with this version
+joblib
+pandas
+matplotlib
+laspy
+lazrs
+plyfile
+cloth-simulation-filter    # imported as CSF
+pillow
+imageio
+imageio-ffmpeg

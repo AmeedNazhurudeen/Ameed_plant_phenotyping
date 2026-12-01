@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# raw scans and anything the pipeline can rebuild
+02_pipeline_aug-nov/data/1_raw_las/*.las
+02_pipeline_aug-nov/data/2_downsampled/*.ply
+02_pipeline_aug-nov/results/_feature_cache/
+02_pipeline_aug-nov/results/_eval_cache/
