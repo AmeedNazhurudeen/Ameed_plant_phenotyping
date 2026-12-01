@@ -1,0 +1,31 @@
+======================================================================
+ STEP 3 — TRAIN + PREDICT   (stem vs leaf)
+======================================================================
+
+[1/5] Loading labels
+  151,152 labelled points, 46 features (20, 50, 100)
+    stem    22,520
+    leaf   128,632
+
+[2/5] Random 30% hold-out  (optimistic reference)
+  accuracy 0.9773  kappa 0.9140  stem 0.8647  leaf 0.9734  mIoU 0.9190
+
+[3/5] Leave-one-stage-out with smoothing  (the honest number)
+  hold out P2:  stem 0.6555 -> 0.6968   leaf 0.9414   acc 0.9484
+  hold out P3:  stem 0.7461 -> 0.7815   leaf 0.9264   acc 0.9417
+  hold out P5:  stem 0.5818 -> 0.6329   leaf 0.9419   acc 0.9472
+  MEAN  accuracy 0.9458   stem IoU 0.7037   mIoU 0.8201
+
+[4/5] Final model on all labelled data
+  -> results\model\et_model.joblib
+
+[5/5] Predicting every cloud
+  [G-DRD01-230601.ply] stem 0 (0.0%)  leaf 5,129 (100.0%)  unknown 0 (0.0%)
+  [G-DRD02-230621.ply] stem 18,319 (8.8%)  leaf 183,094 (88.3%)  unknown 5,888 (2.8%)
+  [G-DRD03-230629.ply] stem 35,277 (8.1%)  leaf 389,918 (89.4%)  unknown 11,026 (2.5%)
+  [G-DRD04-230705.ply] stem 19,713 (7.8%)  leaf 224,965 (89.2%)  unknown 7,443 (3.0%)
+  [G-DRD05-230711.ply] stem 21,498 (7.0%)  leaf 276,225 (90.3%)  unknown 8,284 (2.7%)
+
+DONE in 143.6s
+  random hold-out : accuracy 0.9773  stem IoU 0.8647  mIoU 0.9190
+  leave-one-stage : accuracy 0.9458  stem IoU 0.7037  mIoU 0.8201
