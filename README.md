@@ -29,8 +29,7 @@ flowchart LR
     B --> C["Step 2<br/>Soil removal<br/>CSF + height above ground"]
     C --> D["Step 3<br/>Stem / leaf<br/>random forest"]
     D --> E["Step 4<br/>Single plants<br/>stem-seeded growth"]
-    E --> F["Step 5<br/>Single leaves<br/>tip tracing"]
-    F --> G["📏 Leaf tables<br/>length, insertion height"]
+    E --> F["Step 5<br/>Single leaves<br/>+ length tables"]
 ```
 
 <p align="center">
